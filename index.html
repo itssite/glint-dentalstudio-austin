@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glint Dental Studio Austin | Cosmetic & Concierge Dentist Austin</title>
+    <style>
+        :root {
+            --primary-gold: #d4af37;
+            --deep-black: #1a1a1a;
+            --soft-white: #fdfdfd;
+            --text-gray: #4a4a4a;
+            --section-bg: #f8f9fa;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            line-height: 1.8;
+            color: var(--text-gray);
+            margin: 0;
+            padding: 0;
+            background-color: var(--soft-white);
+        }
+
+        /* Navigation */
+        nav {
+            background: #fff;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .logo img {
+            height: 50px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--deep-black);
+            margin-left: 30px;
+            font-weight: 500;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 100px 5%;
+            background: linear-gradient(rgba(255,255,255,0.92), rgba(255,255,255,0.92)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKzZSMpUtfObn3LQLDBj5Tzgfm_p_MFL5hIg&s');
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            color: var(--deep-black);
+            margin-bottom: 20px;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Content Sections */
+        .section-container {
+            padding: 80px 5%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .solid-card {
+            background: #fff;
+            border-radius: 12px;
+            padding: 50px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.04);
+            margin-bottom: 50px;
+            border-top: 4px solid var(--primary-gold);
+        }
+
+        h2, h3 {
+            color: var(--deep-black);
+            margin-top: 0;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .service-item {
+            padding: 30px;
+            background: #fff;
+            border: 1px solid #eee;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .service-item:hover {
+            border-color: var(--primary-gold);
+            transform: translateY(-5px);
+        }
+
+        .icon-box {
+            width: 40px;
+            height: 40px;
+            margin-bottom: 20px;
+        }
+
+        /* Standard Links */
+        .kw-link {
+            color: var(--deep-black);
+            text-decoration: underline;
+            text-decoration-color: var(--primary-gold);
+            transition: 0.3s;
+        }
+
+        .kw-link:hover {
+            color: var(--primary-gold);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--deep-black);
+            color: #fff;
+            padding: 60px 5% 20px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1.5fr 1fr;
+            gap: 50px;
+            border-bottom: 1px solid #333;
+            padding-bottom: 40px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        @media (max-width: 768px) {
+            .grid-2 { grid-template-columns: 1fr; }
+            .hero h1 { font-size: 2.2rem; }
+            .footer-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            <img src="https://glintatx.com/wp-content/uploads/2023/03/glint-logo.svg" alt="Glint Dental Studio Austin">
+        </div>
+        <div class="nav-links">
+            <a href="https://glintatx.com/">Home</a>
+            <a href="tel:+15126534009">Contact Us</a>
+            <a href="https://glintatx.com/" style="background: var(--primary-gold); color: white; padding: 10px 20px; border-radius: 5px; margin-left: 20px;">Book Now</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1 style="line-height: 1.2;">Elevating Oral Health with <a href="https://glintatx.com/" style="color: inherit; text-decoration: none; border-bottom: 3px solid var(--primary-gold);">Glint Dental Studio Austin</a></h1>
+        <p style="max-width: 800px; margin: 20px auto; font-size: 1.1rem;">In the heart of Texas, where innovation meets tradition, we stand as a beacon of excellence for those seeking more than just a standard dental checkup. We provide a sanctuary for oral health where artistry and medical expertise converge.</p>
+        <div style="margin-top: 40px;">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHTex6uwtlSEakr3ow5dOBnX5c6Aeo8oSJGg&s" alt="Modern Dental Studio" style="width: 100%; max-width: 850px; border-radius: 15px; box-shadow: 0 20px 40px rgba(0,0,0,0.12);">
+        </div>
+    </header>
+
+    <div class="section-container">
+        
+        <section class="solid-card">
+            <div class="grid-2">
+                <div>
+                    <h2>Austin’s Premier <a href="https://maps.app.goo.gl/DWMeLC4k69VEGpD89" class="kw-link">cosmetic dentist Austin</a></h2>
+                    <p>Located at 1600 S 1st St Suite 160, Austin, TX 78704, our studio is dedicated to transforming the way patients perceive oral healthcare. By merging clinical precision with a boutique, patient-first philosophy, we have established ourselves as the premier choice for life-changing results. Our mission is to bridge the gap between necessary medical care and the luxurious experience of a wellness spa.</p>
+                    <p>The philosophy at Glint Dental Studio Austin is built on an honest commitment to personalized care, artistry, and absolute patient comfort. We understand that your smile is your most significant social asset, and achieving perfection requires more than just technical skill—it requires an eye for aesthetics and a deep understanding of facial harmony. Dr. Iana Elledge treats every patient as a unique canvas, ensuring that every restoration feels and looks like a natural extension of themselves.</p>
+                    <p>In today's fast-paced world, finding a practitioner who listens is rare. We take the time to understand your goals, whether they are functional, aesthetic, or both. From the moment you step into our studio, the atmosphere is designed to lower cortisol and heighten trust. We believe that a relaxed patient is a healthy patient, and we spare no effort in maintaining an environment that reflects that belief.</p>
+                </div>
+                <div>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN-nC0h5qnFRQ40WWDIYlQKiG9Cztv9QXaog&s" alt="Smile Transformation" style="width: 100%; border-radius: 10px; box-shadow: 0 10px 20px rgba(0,0,0,0.05);">
+                </div>
+            </div>
+        </section>
+
+        <section style="margin-bottom: 80px;">
+            <h2 style="text-align: center; font-size: 2.2rem; margin-bottom: 10px;">Tailored <a href="https://maps.app.goo.gl/DWMeLC4k69VEGpD89" class="kw-link">cosmetic dentistry austin tx</a></h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 50px;">From subtle enhancements to comprehensive restorations, we offer a range of boutique services that cater to the discerning resident. Our treatments are not "one size fits all"—they are custom-tailored to your biological needs and lifestyle aspirations.</p>
+            
+            <div class="service-grid">
+                <div class="service-item">
+                    <svg class="icon-box" viewBox="0 0 24 24" fill="none" stroke="#d4af37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                    <h3><a href="https://maps.app.goo.gl/DWMeLC4k69VEGpD89" class="kw-link">smile makeover austin</a></h3>
+                    <p>Total transformations using porcelain veneers, bonding, and advanced digital design to create the perfect aesthetic balance. We analyze your smile line, lip position, and facial symmetry to ensure a result that is both radiant and age-appropriate. Our makeovers are designed to last a lifetime, utilizing the most durable materials available in modern dentistry.</p>
+                </div>
+                <div class="service-item">
+                    <svg class="icon-box" viewBox="0 0 24 24" fill="none" stroke="#d4af37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                    <h3><a href="https://maps.app.goo.gl/DWMeLC4k69VEGpD89" class="kw-link">concierge dentist austin</a></h3>
+                    <p>Experience personalized care where your time is respected. We prioritize efficiency, comfort, and an intimate, patient-focused environment. This isn't high-volume dentistry; it's high-attention dentistry. We handle all the details of your visit so you can focus on your health. From scheduling to insurance coordination, our concierge approach removes the friction from dental care.</p>
+                </div>
+                <div class="service-item">
+                    <svg class="icon-box" viewBox="0 0 24 24" fill="none" stroke="#d4af37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 8l4 4-4 4M8 12h7"></path></svg>
+                    <h3><a href="https://maps.app.goo.gl/DWMeLC4k69VEGpD89" class="kw-link">aesthetic dentist austin</a></h3>
+                    <p>Utilizing a "face-first" approach to dentistry, our treatments focus on natural-looking symmetry, healthy gums, and radiant enamel. We utilize the science of biomimetic dentistry to restore teeth in a way that mimics their natural strength and beauty. Our aesthetic services include teeth whitening, gum contouring, and composite bonding, all performed with microscopic precision.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="solid-card">
+            <div class="grid-2">
+                <div>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKzZSMpUtfObn3LQLDBj5Tzgfm_p_MFL5hIg&s" alt="Luxury Dentist Equipment" style="width: 100%; border-radius: 10px;">
+                </div>
+                <div>
+                    <h2>The <a href="https://maps.app.goo.gl/DWMeLC4k69VEGpD89" class="kw-link">luxury dentist austin</a> Difference</h2>
+                    <p>Seeking a <a href="https://maps.app.goo.gl/DWMeLC4k69VEGpD89" class="kw-link">high end dentist austin</a> means expecting the best in technology. Our studio features digital imaging and minimally invasive techniques to ensure every <a href="https://maps.app.goo.gl/DWMeLC4k69VEGpD89" class="kw-link">private dentist austin</a> visit is painless. We have invested in the future of dentistry so that you don't have to deal with the discomforts of the past. Intraoral scanners, 3D printing, and laser therapy allow for faster healing and more predictable outcomes.</p>
+                    <p>We partner with world-class dental laboratories to ensure that every crown, bridge, and veneer is made from the highest quality ceramics that mimic light-reflecting properties of natural enamel. The depth, translucency, and texture of our restorations are what set us apart. We believe that a crown shouldn't just fit—it should disappear into the smile. This level of craftsmanship is why so many patients trust us for their most complex reconstructive needs.</p>
+                    <p>Beyond the tech, our luxury lies in the experience. We offer weighted blankets, noise-canceling headphones, and a curation of comforts that ensure you are pampered throughout your appointment. This holistic approach to patient care is why we are recognized as a leader in private dentistry. We don't just fix teeth; we care for people.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="solid-card">
+            <h3>Advanced Clinical Expertise & Smile Architecture</h3>
+            <p>At Glint Dental Studio Austin, we view smile design as a form of architecture. It requires a solid foundation, structural integrity, and a beautiful exterior. For many, this journey begins with a comprehensive evaluation of the bite and jaw alignment. As a top <a href="https://maps.app.goo.gl/DWMeLC4k69VEGpD89" class="kw-link">private dentist Austin</a>, Dr. Elledge understands that aesthetic beauty cannot be sustained without functional health. We address underlying issues like teeth grinding or misalignment before applying the artistic finishing touches of <a href="https://maps.app.goo.gl/DWMeLC4k69VEGpD89" class="kw-link">cosmetic dentistry Austin TX</a>.</p>
+            <p>Our commitment to continuing education means that we are always at the forefront of dental science. We utilize "biomimetic" principles, which aim to conserve as much of the natural tooth structure as possible. Unlike traditional methods that might involve aggressive filing of the teeth, our <a href="https://maps.app.goo.gl/DWMeLC4k69VEGpD89" class="kw-link">high end dentist Austin</a> protocols prioritize the long-term vitality of your smile. By using advanced bonding materials that flex and move like natural dentin, we provide restorations that are not only beautiful but remarkably resilient to the stresses of daily life.</p>
+            <p>For those considering a <a href="https://maps.app.goo.gl/DWMeLC4k69VEGpD89" class="kw-link">smile makeover Austin</a>, the process is deeply collaborative. We use high-resolution photography and digital mock-ups to show you a preview of your transformation before we even begin. This "test drive" of your new smile allows us to make adjustments to the shape, length, and shade of your teeth based on your feedback. It is this level of detail and patient involvement that defines the <a href="https://maps.app.goo.gl/DWMeLC4k69VEGpD89" class="kw-link">luxury dentist Austin</a> experience. We believe that true luxury is having the peace of mind that your results will be exactly as you imagined.</p>
+            <p>Our studio also specializes in full-mouth reconstruction for patients who have suffered from extensive wear, decay, or trauma. This process involves a meticulous blend of science and art, often requiring crowns, dental implants, and porcelain veneers to restore a smile to its former glory—or better. As a leading <a href="https://maps.app.goo.gl/DWMeLC4k69VEGpD89" class="kw-link">aesthetic dentist Austin</a>, we don't just aim for "good enough"; we aim for a masterpiece. Every angle is checked, every contact point is verified, and every shade is matched to perfection.</p>
+        </section>
+
+        <section id="location" style="margin-top: 80px;">
+            <div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: stretch;">
+                
+                <div style="flex: 1.2; min-width: 300px; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.08); position: relative; height: 480px;">
+                    <a href="https://www.google.com/maps/place/Glint+Dental+Studio+Austin/@30.2488772,-97.755692,938m/data=!3m2!1e3!4b1!4m6!3m5!1s0x8644b55d77df7531:0x5104844fd04a3816!8m2!3d30.2488772!4d-97.755692!16s%2Fg%2F11sk07cvcg" target="_blank" style="display: block; position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 10; cursor: pointer;"></a>
+                    <iframe 
+                        src="https://www.google.com/maps/d/embed?mid=1KCX6J_r3_YSg0HD5iaLLjmpuaz5LmBw&ehbc=2E312F" 
+                        width="100%" 
+                        height="480" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+
+                <div style="flex: 1; min-width: 300px; display: flex; flex-direction: column; justify-content: center;">
+                    <h2 style="color: #1a1a1a; font-size: 1.8rem; margin-bottom: 20px; border-bottom: 2px solid #d4af37; padding-bottom: 10px; display: inline-block;">Connect with Glint</h2>
+                    
+                    <p style="font-size: 0.9rem; color: #555; line-height: 1.7; margin-bottom: 25px;">
+                        Glint Dental Studio Austin, based in Austin (1600 S 1st St Suite 160, Austin, TX 78704), delivers an expert <a href="https://maps.app.goo.gl/DWMeLC4k69VEGpD89" class="kw-link">cosmetic dentist Austin</a> service built on the honest commitment of personalized care. Our team provides solutions for patients seeking a reliable <a href="https://maps.app.goo.gl/DWMeLC4k69VEGpD89" class="kw-link">concierge dentist Austin</a> experience, including <a href="https://maps.app.goo.gl/DWMeLC4k69VEGpD89" class="kw-link">luxury dentist Austin</a> full mouth reconstruction and <a href="https://maps.app.goo.gl/DWMeLC4k69VEGpD89" class="kw-link">high end dentist Austin</a> smile makeovers.
+                    </p>
+
+                    <div style="background-color: #f9f9f9; padding: 25px; border-radius: 8px; border-left: 4px solid #d4af37;">
+                        <div style="margin-bottom: 15px; display: flex; align-items: flex-start; gap: 12px;">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#d4af37" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            <span style="font-size: 0.9rem;">
+                                <strong>Address:</strong><br>
+                                1600 S 1st St Suite 160, Austin, TX 78704
+                            </span>
+                        </div>
+
+                        <div style="margin-bottom: 15px; display: flex; align-items: center; gap: 12px;">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#d4af37" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l2.27-1.21a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            <span style="font-size: 0.9rem;">
+                                <strong>Phone:</strong><br>
+                                <a href="tel:+15126534009" style="color: #d4af37; text-decoration: none; font-weight: bold;">+1 512-653-4009</a>
+                            </span>
+                        </div>
+
+                        <div style="display: flex; align-items: center; gap: 12px;">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#d4af37" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                            <span style="font-size: 0.9rem;">
+                                <strong>Website:</strong><br>
+                                <a href="https://glintatx.com/" style="color: #333; text-decoration: underline;">www.glintatx.com</a>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="solid-card" style="margin-top: 50px;">
+            <h3>The Long-term Impact of Elite Dental Care</h3>
+            <p>Investing in your smile is one of the most impactful decisions you can make for your professional and personal life. Studies have shown that a confident smile is linked to higher perceived levels of competence and trustworthiness. At Glint Dental Studio Austin, we help you achieve that confidence through a blend of preventative health and world-class aesthetics. As a leading <a href="https://maps.app.goo.gl/DWMeLC4k69VEGpD89" class="kw-link">cosmetic dentist Austin</a>, Dr. Elledge understands that the true measure of our success is the renewed self-esteem our patients carry with them.</p>
+            <p>Our commitment to excellence extends to the community we serve. Located in the vibrant heart of Austin, we are proud to be part of a city that values health, innovation, and individuality. We bring these same values into our studio every day. Whether we are conducting a routine cleaning or a complex <a href="https://maps.app.goo.gl/DWMeLC4k69VEGpD89" class="kw-link">luxury dentist Austin</a> makeover, we treat every interaction with the gravity and care it deserves. We believe that everyone deserves a smile they are proud to show off, and we are here to make that a reality for the people of Texas.</p>
+            <p>Furthermore, we understand the anxieties often associated with dental visits. Our <a href="https://maps.app.goo.gl/DWMeLC4k69VEGpD89" class="kw-link">concierge dentist Austin</a> model is specifically designed to alleviate these fears. By maintaining a quiet, private, and beautifully appointed space, we provide a different kind of dental experience—one that feels like a retreat rather than a chore. We use the latest in pain management and sedation options to ensure that even the most nervous patients feel completely at ease. From the ambient lighting to the curated music, every sensory detail is optimized for your tranquility.</p>
+            <p>We invite you to experience the Glint difference for yourself. Our team is passionate about what we do, and we think it shows in every smile we create. If you are ready to take your oral health to the next level with a <a href="https://maps.app.goo.gl/DWMeLC4k69VEGpD89" class="kw-link">high end dentist Austin</a> who truly cares, look no further than Glint Dental Studio. We are honored to be your partners in health and beauty, and we look forward to seeing you soon in our South First studio.</p>
+        </section>
+    </div>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <img src="https://glintatx.com/wp-content/uploads/2023/03/glint-logo.svg" alt="Glint Logo" style="filter: brightness(0) invert(1); height: 45px; margin-bottom: 20px;">
+                <p style="color: #999;">Recognized for quality workmanship and proven by over 128 excellent reviews with a 5.0-star rating. Your leading choice for <a href="https://maps.app.goo.gl/DWMeLC4k69VEGpD89" style="color: #ccc;">aesthetic dentist Austin</a> services in Central Texas.</p>
+            </div>
+            <div>
+                <h4 style="color: var(--primary-gold); margin-bottom: 20px;">Hours & Request</h4>
+                <p style="color: #999; font-size: 0.9rem;">
+                    Monday - Thursday: 8:00 AM – 4:00 PM<br>
+                    Friday: Upon Request Only<br>
+                    Sat - Sun: Closed
+                </p>
+                <p style="color: #999; font-size: 0.9rem; margin-top: 15px;">
+                    Led by board-certified cosmetic dentist Dr. Iana Elledge. We are committed to providing the highest standard of <a href="https://maps.app.goo.gl/DWMeLC4k69VEGpD89" style="color: #999;">private dentist Austin</a> care.
+                </p>
+            </div>
+            <div style="text-align: right;">
+                <h4 style="color: var(--primary-gold); margin-bottom: 20px;">Ready for a change?</h4>
+                <a href="https://glintatx.com/" style="background: var(--primary-gold); color: white; text-decoration: none; padding: 12px 25px; border-radius: 5px; display: inline-block;">Get Your Smile Makeover</a>
+            </div>
+        </div>
+        <div style="text-align: center; padding-top: 40px; color: #555; font-size: 0.8rem;">
+            © 2026 <a href="https://glintatx.com/" style="color: #555; text-decoration: none;">Glint Dental Studio Austin</a>. 1600 S 1st St Suite 160, Austin, TX 78704. All rights reserved. Your premier destination for <a href="https://maps.app.goo.gl/DWMeLC4k69VEGpD89" style="color: #555;">cosmetic dentistry Austin TX</a>.
+        </div>
+    </footer>
+
+</body>
+</html>
